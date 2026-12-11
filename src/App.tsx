@@ -1,8 +1,9 @@
+import { RouterProvider } from "react-router";
+import { router } from "./routes";
+
 function App() {
   return (
-    <>
-    <h1 className='text-2xl font-bold'>hello world</h1>
-    </>
+    <RouterProvider router={router} />
   )
 }
 
