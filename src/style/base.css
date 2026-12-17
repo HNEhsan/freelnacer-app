@@ -70,8 +70,7 @@
     }
 
     html,
-    body {
-        min-height: 100vh;
+    body {        
         font-family: "Vazirmatn", sans-serif;
         user-select: none;
         background-color: rgb(var(--background-app-rgb));

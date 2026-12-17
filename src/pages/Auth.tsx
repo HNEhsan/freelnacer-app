@@ -4,7 +4,7 @@ import { CheckOTPForm } from "../features/authentication/CheckOTPForm"
 
 export const Auth = (): React.ReactElement => {
     return (
-        <div className="2xl:max-w-xl h-screen flex flex-col items-center justify-center mx-auto">
+        <div className="xl:max-w-xl flex flex-col items-center justify-center mx-auto h-screen overflow-y-hidden -mt-16 md:mt-0">
             <div className="flex flex-col items-center justify-center mx-auto">
                 <div className="w-full md:w-80 border border-blue-100 rounded-2xl shadow-lg shadow-primary-500 p-4 space-y-2">
 
@@ -14,7 +14,7 @@ export const Auth = (): React.ReactElement => {
                         <span>💻</span>
                     </div>
 
-                    {/* <SendOTPForm /> */}
+                    <SendOTPForm />
 
                     <CheckOTPForm phoneNumber="32232" />
 

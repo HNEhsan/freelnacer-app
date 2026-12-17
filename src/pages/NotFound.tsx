@@ -4,7 +4,7 @@ import { Link } from "react-router";
 
 export const NotFound = (): React.ReactElement => {
     return (
-        <div className="min-h-screen flex flex-col items-center justify-center px-4 bg-secondary-50">
+        <div className="lg:h-screen flex flex-col items-center justify-center px-4 bg-secondary-50">
             <div className="w-full max-w-md flex flex-col items-center text-center">
 
                 {/* Illustration */}
@@ -74,9 +74,9 @@ export const NotFound = (): React.ReactElement => {
                 </div>
 
                 {/* Content */}
-                <div className="space-y-3 mb-8">
+                <div className="space-y-3 mb-4">
                     <h1 className="text-6xl font-black text-primary-900">
-                        404
+                        ۴۰۴ 
                     </h1>
 
                     <h2 className="text-xl font-bold text-secondary-900">
@@ -106,11 +106,6 @@ export const NotFound = (): React.ReactElement => {
                         بازگشت به صفحه قبل
                     </button>
                 </div>
-
-                {/* Footer */}
-                <p className="mt-10 text-xs text-secondary-400">
-                    خطای 404 | صفحه مورد نظر در دسترس نیست
-                </p>
 
             </div>
         </div>

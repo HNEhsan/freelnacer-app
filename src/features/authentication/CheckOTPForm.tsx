@@ -49,11 +49,11 @@ export const CheckOTPForm = ({ phoneNumber }: CheckOTPFormProps): React.ReactEle
 
             {/* Send Again */}
             <div className="flex items-center justify-between">
-                <p className="text-sm text-red-600 hover:cursor-pointer">
+                <p className="text-sm text-primary-600 hover:cursor-pointer hover:text-primary-900">
                     دریافت مجدد کد
                 </p>
-                <div className="flex items-center justify-between gap-1 text-sm">
-                    <span>60</span>
+                <div className="flex items-center justify-between gap-1 text-sm text-gray-400">
+                    <span className="font-bold">120</span>
                     <p>ثانیه</p>
                 </div>
             </div>
